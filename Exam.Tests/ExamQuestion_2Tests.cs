@@ -5,7 +5,7 @@ namespace Exam.Tests
 {
     public class ExamQuestion_2Tests
     {
-        // ===== QUESTION 2A TESTS =====
+       
         [Theory]
         [InlineData(10, 2, "5")]
         [InlineData(0, 5, "0")]
@@ -37,7 +37,7 @@ namespace Exam.Tests
             Assert.Equal("Cannot divide by zero.", result);
         }
 
-        // ===== QUESTION 2B TESTS =====
+        
         [Theory]
         [InlineData("42", "42")]
         [InlineData("0", "0")]
@@ -82,7 +82,7 @@ namespace Exam.Tests
             Assert.Equal("Invalid number entered.", result);
         }
 
-        // ===== QUESTION 2C TESTS =====
+        
         [Theory]
         [InlineData(25, "Registration successful.")]
         [InlineData(18, "Registration successful.")]

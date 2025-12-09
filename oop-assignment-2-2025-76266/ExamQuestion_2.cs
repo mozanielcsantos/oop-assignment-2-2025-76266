@@ -16,7 +16,7 @@ namespace oop_assignment_2_2025_76266
             TestUserRegistration();
         }
 
-        // ===== QUESTION 2A =====
+        
         public static string Divide(int numerator, int denominator)
         {
             try
@@ -30,7 +30,7 @@ namespace oop_assignment_2_2025_76266
             }
         }
 
-        // ===== QUESTION 2B =====
+        
         public static string ConvertToInt(string input)
         {
             try
@@ -48,7 +48,7 @@ namespace oop_assignment_2_2025_76266
             }
         }
 
-        // ===== QUESTION 2C =====
+        
         public static string RegisterUser(int age)
         {
             try
@@ -66,7 +66,7 @@ namespace oop_assignment_2_2025_76266
             }
         }
 
-        // ===== TEST METHODS =====
+        
         private static void TestDivision()
         {
             Console.WriteLine("Testing Division:");

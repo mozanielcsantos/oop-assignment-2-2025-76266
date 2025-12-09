@@ -5,7 +5,7 @@ namespace Exam.Tests
 {
     public class ExamQuestion_1Tests
     {
-        // ===== QUESTION 1A TESTS =====
+        
         [Theory]
         [InlineData("0831234567")]
         [InlineData("0859876543")]
@@ -38,17 +38,17 @@ namespace Exam.Tests
         [Fact]
         public void IsValidIrishMobile_AssignmentExamples_MatchExpected()
         {
-            // Expected Matches from assignment
+            
             Assert.True(ExamQuestion_1.IsValidIrishMobile("0831234567"));
             Assert.True(ExamQuestion_1.IsValidIrishMobile("0899988776"));
 
-            // Expected Non-Matches from assignment  
+             
             Assert.False(ExamQuestion_1.IsValidIrishMobile("0812345678"));
             Assert.False(ExamQuestion_1.IsValidIrishMobile("083 1234567"));
             Assert.False(ExamQuestion_1.IsValidIrishMobile("08312345678"));
         }
 
-        // ===== QUESTION 1B TESTS =====
+       
         [Theory]
         [InlineData("Gold", 0.30)]
         [InlineData("GOLD", 0.30)]
@@ -87,7 +87,7 @@ namespace Exam.Tests
         [Fact]
         public void GetDiscount_NullInput_ReturnsZero()
         {
-            // FIXED: Added ! after null to handle nullable reference types
+            
             decimal result = ExamQuestion_1.GetDiscount(null!);
             Assert.Equal(0.00m, result);
         }
@@ -103,7 +103,7 @@ namespace Exam.Tests
         [Fact]
         public void GetDiscount_OriginalExampleFromLink_ReturnsZeroForUnknown()
         {
-            // These levels were in the original nested-if code but not in our refactored version
+            
             Assert.Equal(0.00m, ExamQuestion_1.GetDiscount("Platinum"));
             Assert.Equal(0.00m, ExamQuestion_1.GetDiscount("Diamond"));
             Assert.Equal(0.00m, ExamQuestion_1.GetDiscount("Elite"));

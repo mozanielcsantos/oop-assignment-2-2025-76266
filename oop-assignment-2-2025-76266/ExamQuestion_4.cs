@@ -14,28 +14,26 @@ namespace oop_assignment_2_2025_76266
             TestPriceFormat();
         }
 
-        // ===== QUESTION 4A =====
-        // Format integer to always show 5 digits with leading zeros
+        
         public static string FormatToFiveDigits(int number)
         {
             return number.ToString("D5");
         }
 
-        // ===== QUESTION 4B =====
-        // Format price with € symbol, thousands separators, and 2 decimal places
+        
         public static string FormatPrice(decimal price)
         {
-            // Create a custom number format
+            
             return price.ToString("C", CultureInfo.CreateSpecificCulture("en-IE"));
         }
 
-        // Alternative method using string formatting
+        
         public static string FormatPriceManual(decimal price)
         {
             return string.Format(CultureInfo.CreateSpecificCulture("en-IE"), "€{0:N2}", price);
         }
 
-        // ===== TEST METHODS =====
+        
         private static void TestFiveDigitFormat()
         {
             Console.WriteLine("Testing 5-Digit Number Format:");
@@ -48,8 +46,8 @@ namespace oop_assignment_2_2025_76266
                 (123, "00123"),
                 (99999, "99999"),
                 (1, "00001"),
-                (123456, "123456"), // More than 5 digits
-                (-42, "-00042"), // Negative numbers
+                (123456, "123456"), 
+                (-42, "-00042"), 
                 (-1, "-00001")
             };
 
